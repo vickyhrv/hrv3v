@@ -1,0 +1,69 @@
+/* Enhanced existing site: same pages, content and layout as the legacy build, refined on top of its stylesheet. */
+
+:root {
+  --amber: #ff8a3d;
+  --coral: #f26a21;
+  --hrv-orange: #f26a21;
+  --hrv-orange-soft: #ff8a3d;
+  --hrv-orange-deep: #c2460e;
+  --bg: #0b0a09;
+  --text-2: #cfc9c2;
+  --text-3: #a39e98;
+  --line: rgb(255 255 255 / 0.14);
+}
+
+html { background: var(--bg); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+.inside .cover, .filters { background-color: var(--bg); }
+.filters { background: color-mix(in oklab, var(--bg) 92%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+::selection { background: var(--hrv-orange); color: #fff; }
+:focus-visible, .inside :is(a, button, input, select, textarea):focus-visible { outline: 2px solid var(--hrv-orange-soft); outline-offset: 3px; }
+
+/* Type: tighter rhythm, better wrapping, more contrast on long reads */
+body, button, input, textarea { letter-spacing: -0.012em; }
+h2, h3, .lead { text-wrap: balance; }
+p { text-wrap: pretty; }
+.inside h1 { letter-spacing: -0.045em; line-height: 0.98; }
+.chapter h2, .outro h2 { letter-spacing: -0.04em; line-height: 1.04; }
+.chapter p, .entry p, .board p, .value p, .split p, .feature p, .subs p, .copy p:not(.lead) { color: var(--text-2); }
+#partners p { color: var(--text-2); }
+.entry small, .product small, .catalog [role='status'], #roles p { color: var(--text-3); }
+.cover > div > small, .feature small, .back, .tag, .next small, .role small { letter-spacing: 0; font-weight: 500; color: var(--hrv-orange-soft); }
+
+/* Header: crisper glass */
+header, dialog, .action, article { border-color: rgb(255 255 255 / 0.12); box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.08), 0 18px 50px -20px rgb(0 0 0 / 0.6); }
+header { background: linear-gradient(rgb(255 255 255 / 0.06), rgb(255 255 255 / 0.02)), rgb(14 13 12 / 0.72); }
+nav a[aria-current], nav:not(:has(:hover)) [aria-current] { color: var(--hrv-orange-soft); }
+
+/* Buttons: brand orange instead of flat grey */
+.action, .inside .action { background: var(--hrv-orange); color: #fff; border-color: transparent; box-shadow: 0 10px 30px -12px rgb(242 106 33 / 0.55); transition: background 0.3s, box-shadow 0.3s, transform 0.4s cubic-bezier(.2,.8,.2,1); }
+.action:hover, .inside .action:hover { background: var(--hrv-orange-deep); box-shadow: 0 14px 36px -12px rgb(242 106 33 / 0.7); transform: translateY(-1px); }
+.cover a { border-bottom-color: rgb(255 138 61 / 0.6); }
+.cover a:hover { color: var(--hrv-orange-soft); }
+
+/* Images: no oversized crop, softer corners, colour portraits */
+figure img, .companies img { height: 100%; inset: 0; transform: none !important; }
+.board img { filter: saturate(0.85) contrast(1.02); border-radius: 18px; }
+.board img:hover { filter: none; }
+.panorama, .companies { border-radius: clamp(18px, 2.2vw, 40px); }
+.feature img, .careers figure, .cover figure { border-radius: clamp(14px, 1.6vw, 28px); }
+
+/* Lists and cards: clearer hover, brand accents */
+.entry, .product, .role, .archive a:not([hidden]) { border-color: var(--line); }
+a.entry:hover, .product:hover { background: rgb(255 138 61 / 0.06); }
+a.entry:hover span, .product:hover span { color: var(--hrv-orange-soft); }
+.role { transition: padding 0.4s cubic-bezier(.2,.8,.2,1), background 0.3s; }
+.role:hover { background: rgb(255 138 61 / 0.05); padding-inline: 1em; }
+.investor-relations + .paper .entry:nth-child(-n+3) { border-radius: 20px; box-shadow: 0 24px 60px -30px rgb(0 0 0 / 0.8); }
+article { background: rgb(255 255 255 / 0.04); }
+
+/* Forms: consistent fields with a visible focus ring */
+input, textarea, select, .prose textarea, .prose input, .prose select, .filters > *, #roles input, .archive input {
+  border-radius: 12px; border: 1px solid rgb(255 255 255 / 0.16); background: rgb(255 255 255 / 0.04); color: #fff; transition: border-color 0.2s, box-shadow 0.2s;
+}
+input:focus, textarea:focus, select:focus { outline: none; border-color: var(--hrv-orange-soft); box-shadow: 0 0 0 4px rgb(255 138 61 / 0.18); }
+
+/* Footer */
+footer { border-top-color: var(--line); }
+footer a:hover, footer button:hover { color: var(--hrv-orange-soft); }
+
+@media (hover: none) { nav a, nav button { min-height: 48px; } }

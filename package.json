@@ -1,0 +1,24 @@
+{
+  "name": "hrv-web-2027",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "extract": "node scripts/extract.mjs",
+    "images": "node scripts/images.mjs",
+    "dev": "npm run dev -w lumen",
+    "build": "npm run build -w lumen",
+    "lint": "npm run lint -w lumen",
+    "typecheck": "npm run typecheck -w lumen && npm run typecheck -w @hrv/core",
+    "package": "node scripts/package.mjs",
+    "smoke": "node scripts/smoke.mjs 18700",
+    "serve": "node deploy-out/site/deploy/server.mjs"
+  },
+  "devDependencies": {
+    "node-html-parser": "^7.0.1",
+    "sharp": "^0.34.5"
+  }
+}

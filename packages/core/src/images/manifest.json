@@ -1,0 +1,282 @@
+{
+  "flask": {
+    "width": 3840,
+    "height": 2160,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Scientist in a lab coat holding an Erlenmeyer flask",
+    "credit": "Pexels 6608501",
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZQAAXBusr7PjUoQlIWAA/uvsmHxF4Q5HhZ2ouRHO5XmqeqZ+x8MuQT2fzdSY8AJq6Jm/o4n9XUunYTCbD/KsO63GM6fz5C+SkpgKi7JsgmMOWot5reAA"
+  },
+  "cleanroom": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Technicians in sterile suits operating a pharmaceutical filling line",
+    "credit": "Elements Interactive, Pexels 38688812",
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwCdAB+DO98WaOZ9fpMAAAD+3SB9qjd60rDBdpH4bEz10OH42UPk6K/0NZe6zXA2ZpdS+lrVl17YzjNoU7W7dNtypWxPPtQKxMAAVoAqHDLmPhBLtalZNOuR9GVMmLvDu90YFJAFH93kBls/SDs5mPk4iAAA"
+  },
+  "sealing": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Glass vials being flame-sealed on a pharmaceutical production line",
+    "credit": "Elements Interactive, Pexels 37650270",
+    "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgC7H8ADCRyAjPqp9g6F0rFoAP5+KovoOP9cgIPh3O36z+LNZVTKwMXIRsju4Lc2BWxAbWnMcRfxyENdEHids21Qhehb650yKsoEnMDPmsbjiOCoMjLEq+FxgCzp9alAe2hNwX0GtswUkRIkkyU64Wl1WwvPFQ4AAA=="
+  },
+  "capsules": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Amber softgel capsules spilling from a bottle",
+    "credit": "Pixabay, Pexels 208518",
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdABuF3KJUtjwFLAAA+GLNooGn7a99M8hRTWkpS3iWqcGAEVjPzSR6AgifY3gq5YGOR8kAcwFecp2lVR2vt96p8/cpBGKYgusMvGeiz3ruWoj3QdF+9ky7OJWSSO9Oi/DQAAA="
+  },
+  "blister": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Tablets in silver and orange blister packs",
+    "credit": "Kaboompics, Pexels 4210607",
+    "blur": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABwBQCdASoYABAAPu1iqU2ppaOiMAgBMB2JbADCroB+ADmATRmRGwrlkyEgob4bz9H6EgCAAP7nVzF4Sl2WytCxkUWi73aEXySEwEWVjPMvrjmKX7Ow4cRDPRmqLW5itoVnC3VQp5tqIIr/Njy+8QDWK+lv0ApAU3zT4aMk9J26DvvhHWZhXe7299+qMHif4ygb+tDLc85zGpC8FgoBw9Zcj16elvOQKEz8FVfwWD//lXzwupw/hoyLSzjJGc5xe/KYHx6ZasIqk+5nziSM+Cy7UAAAAA=="
+  },
+  "port": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Aerial view of a shipping container terminal",
+    "credit": "CHUTTERSNAP, Unsplash",
+    "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBWAO4FvzIbwr9eDntQOiv0g2IAA/oeXymGRzqHpdmIWw5yWdDX8w6FmetmMqBaOCuf1AV7jv3uRit0v8gUwFQcQoLtNQHhBzlLgarYeW6CF54sSGUkgcpaOhnEXTmHh4fe46asQ6zNemc2parOVRtlyXq2hC2NfBRvp+IXpF8tbbmNLdO1pmLA0vpFYqOiE4Hg17u0sTdGBadZhmoDYjQNSeADmHEAAAA=="
+  },
+  "labCorridor": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Scientist working between rows of laboratory analysers",
+    "credit": "Unsplash",
+    "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwC7AYv+zthzbGxCPls+NNfGbMAA/n5trNM31tfeHNP12frz6KIuNKJE1o9AXpvJAVl702K4+P4suL+9PB2X6iChCI2+ltJAGy/EHsp0RZo+NYKXF+YoRw3xU+X966YZ66msw7GH9vHOz3rz+UUEik62wFlqmFVyy18GGyGI6mY+uOgd7Q2GYHlCuxDsJghnTesZ5mPVjyV0/0+I2Vk9AdrpomluU/SCuAAA"
+  },
+  "colleagues": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Two colleagues discussing a project at a laptop",
+    "credit": "Ketut Subiyanto, Pexels 4308104",
+    "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOmUAS5IqrGzETiN7WISsqmAPXRzVNPWPMhar6Nojkyr+TUrrMMRaJjqb5vXau+LQViOBIZCQ7eQ7oCjIaePf4w2UAZgL1Hdl+NqtUYo19x1h7rdfkP/ByqJvXM7D53ygSez9ukQjPHvpN/Z9GuiMqEf+3aUpuriheKgFq8l8kn6YG9Km3+vsbeeYi2podLpPcLwy18x119PLzDuGRsMoAAAA=="
+  },
+  "towers": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Glass office towers seen from street level",
+    "credit": "Unsplash",
+    "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwCdAYxYzykOcAdMBDNnlhDbV6AA+WGkTVDXp4pOdXSTumpvX4nVB4/4V1eWbpncsoCG4wILy1hxVWStj5PjZHIL/pPZtgQawGSxBTYTjL4QYlUA5Dsu/x5opzdH6+sJL42TQ8UG6DHHekWMDSyC9HjfnCHXa459DSAV7rrx+CiM4qn6CxdykWTZwAAA"
+  },
+  "tablets": {
+    "width": 3840,
+    "height": 2686,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Blister packs of white tablets",
+    "credit": "Unsplash",
+    "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAACQBACdASoYABEAPu1srFEppaQiqAqpMB2JZACdM0xBi5cHzIVHvOhWCueYtIAA+d4rz2mA1XVCqc9JQBIUQpMsWvMre9L43mgFwUtYx1YbDLKF16HRcCZSBlpKQcl/1EEtNwyGEY8YDt/ENNMvj6z4/d9Rq/iUcWazJfDztO4YI/BHDMmBjbWxS2XUoTyGu2pshFQIAAA="
+  },
+  "chemist": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Chemist pouring liquid between flasks",
+    "credit": "cottonbro studio, Pexels 6208943",
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwC7MoAB7gOjdXyv2scWsmAA/i8URi1W+9uSd0bfOEhS4erWOI21v9+2fcwAtdmbgreMUNqc/WDj2UZPRUsICKhLsI/0apG+eftVGL4Ap4YOpQKXsQF2bPeoXMi8L/EzwAisN2VFy27QRKXABL3Pw8sdgAAA"
+  },
+  "team": {
+    "width": 1216,
+    "height": 973,
+    "widths": [
+      640,
+      1080,
+      1216
+    ],
+    "alt": "The HRV and NHG Pharma team at their exhibition stand",
+    "credit": "HRV Pharma",
+    "blur": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAACwBACdASoYABMAPu1ur1IppiQiqAgBMB2JZQC9Wd3AQ/A1HkZdDEKdKhtgeMsAAPx4VdqfJfSv/PKv45QJNcGmmjLWoZOu/sLCsILCFQgsUNhXlMULqwKKBXUgDGXMPT2HEGHQd5iZkSTu4auvcEbSMvcQECrj7RbopfL60Vo3+Yn99i6xgZ4DDsF/m0siRRbwV+WgCjmbWY8QBQwMQjWyCHPAx9P+nEsmFD5nclbIUOFHcrekK+BLytVi9PbBKZG5XN+pL4Fk4pEk6AA="
+  },
+  "macaws": {
+    "width": 1544,
+    "height": 884,
+    "widths": [
+      640,
+      1080,
+      1544
+    ],
+    "alt": "Max and Luna, the HRV macaw mascots, wearing HRV shirts",
+    "credit": "HRV Pharma",
+    "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JaAAD5CIFQc9GiUUVtC2EQwAA/vN1FNXZd441ifWvqUvqStNbG9r/m8I63w9YmRTwGIL/wquKquZjtHrvt8nghBVaIj+oA/6QcsaRuycg/jI6dWtiRIk3l3hJTSYV53L7EmX9VOrgWYMWnLSpgAAA"
+  },
+  "lobby": {
+    "width": 819,
+    "height": 878,
+    "widths": [
+      640,
+      819
+    ],
+    "alt": "HRV Pharma office reception in Hyderabad",
+    "credit": "HRV Pharma",
+    "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBQCdASoYABoAPu1urlIppiQiqAgBMB2JYgDA3BEDahJ+bnb0Z5Z1aD7iP/3Wa9/8ECNXAAD7pUahbjJwxLgFxuTP3RQR8XDYnZSrfq2Rva6hJQc8AsfDjtTAhLrGBHXiifuGGyT6W+UNRYM2Ki/DIWtIwzN8PqQDzs0cBTGVNiCqFRjcb26hGkytPRuEGB+nhtRbs78/L7PLo3XwexYMy92ecwADOyGDrUirIFWrAAAA"
+  },
+  "precision": {
+    "width": 2100,
+    "height": 1317,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2100
+    ],
+    "alt": "Scientist pipetting samples into a rack of tubes",
+    "credit": "HRV Pharma",
+    "blur": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABQBACdASoYAA8APu1iqU2ppaOiMAgBMB2JYgCdAB9x/rNEg58m3JqHF32gAP7BtmeKRoJd7zAUwD72gWsxoP1uBx6LeR4ud0sPo3ogude+doEl73vIoY+HPTa/VG9r0lOJf/+Zcs3mCb6dO/pg/5FnK8r1fK/ceMdN0BRX64br3qPqFNXZ282Z7WmRBtx2JkqI1fhzU9ShHjnS3x2ErFWpWsfXmk93mwwxNRw7SyD0AA=="
+  },
+  "microscope": {
+    "width": 1250,
+    "height": 1875,
+    "widths": [
+      640,
+      1080,
+      1250
+    ],
+    "alt": "Researcher at a microscope",
+    "credit": "HRV Pharma",
+    "blur": "data:image/webp;base64,UklGRjQBAABXRUJQVlA4ICgBAADQBwCdASoYACQAPu1qq1EppaOiqrgKATAdiWUAw3WwFs1Z6CISX2kxZmQJI+ouo7/f2ENsd7X3b/rdsMXH5itWELnoIO5PEAD+kQOsRPzbleY0IkuIK/RSJpnXQfN0s1ZK17g0Mt380yfwI7wNG3Ub8JQi4sU5Ny4y5/35hUL/5GScSfJUR/OECsIrqEalOBs/F9Zrz77vvSho43hjNYjfILC2wC7kEUzHxMmYUk8V0GPVB9Y27PqtIgHJAGVI3k80WTzcfK7pvC8DxgGrFdwCz16JqraCHK3IXGAUPoaKHmYspn9V6XcJfBw0zWEgG7PadUn2C5/OmR0xkVLC/7c1uiq0AVbHGEQiap5EPMMyjserQFrdNVqaK+Fy6/Xy8ohcf8xY0A3IAA=="
+  },
+  "hari-kiran-chereddi": {
+    "width": 5504,
+    "height": 5504,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Hari Kiran Chereddi",
+    "credit": "HRV Pharma",
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACwBACdASoYABgAPu1wsFIppiSiqAgBMB2JZwDI1AmTsjTj3Fp6xc//jUi7Wl3gAP4QIASfLzh5G2vhtC84HbY5qgMF80TL8e/fNRkn/2nwthPRcyN8oKaOMR9LcaW32keAP+nZLYtmyukPkru3DqAA"
+  },
+  "rajiv": {
+    "width": 463,
+    "height": 463,
+    "widths": [
+      463
+    ],
+    "alt": "Rajiv Reddy Maddula",
+    "credit": "HRV Pharma",
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwBACdASoYABgAPu1qqk8ppiOiMBgIATAdiUAYz4Id9PFV4Pb0Ecejjn3adCkuKsAA/uLnB/22UeuQjufltkH9r5EOPna91t0AMY1msg66Knf2vPUBNA5YIGDnfyDQjiebj+izBuf9EmlWEs6ynvxJw1CYAuM3ACAAAA=="
+  },
+  "anshu": {
+    "width": 463,
+    "height": 463,
+    "widths": [
+      463
+    ],
+    "alt": "Anshu Shrivastava",
+    "credit": "HRV Pharma",
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwBACdASoYABgAPulep02pJSOiN/VYASAdCWUAygAQ3lMrpzIFkKaL8bfRiG8AAP7LVwtLURrwMnhEQTIkAnSGLWS26OlAv/SEjXl1YJok8JGjSRzWpRVkNrG+zLAAAAA="
+  },
+  "suma": {
+    "width": 460,
+    "height": 460,
+    "widths": [
+      460
+    ],
+    "alt": "Suma Chereddi",
+    "credit": "HRV Pharma",
+    "blur": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAAAQBgCdASoYABgAPu1mq08ppaOiKA1RMB2JQBg9n+W/eX6F/v2Ztn9Q8oPAOC1fD7uvfK9NNYH3w/AA/vHUSZcVlWeMuLb5eO7vRz9VdszPFYydmG7yVPn/HsDlNs114eF7akSIAfVpMWmSZR1EncoIYTzXS4ixLCQ/N7cjK5jV7qRJ7o7+WlAq70UWRgp9U0ihSzyHm9Q9HaHSbCXJbO7bFLMr1bVcy3faQuS2qBUxBClYA/Ekr4GwlPie4hbORMMFTIE2SBfvrRcVnjYh+cVLOURE65/Z4Kxlk41QzS/UgwAA"
+  },
+  "nageshwar": {
+    "width": 800,
+    "height": 800,
+    "widths": [
+      640,
+      800
+    ],
+    "alt": "Nageshwar Rao Koripalli",
+    "credit": "HRV Pharma",
+    "blur": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAABwBQCdASoYABgAPu1oqk+ppiOiKA1RMB2JbADMHYxObykmpdZU7jt38lWnWA43aiujeaAAAP7x0dQfZmt7MOO2A8AR3nwdaXRpH0raYs1WZ9tdciS7onXIB8ndG9xkSwxFDDOd9A49bxE5VQDLsf9UjTz99ksqovq8RGWzNNzl9SqL3b7aoxAl2qtBng4br2Pcf/Z1RWFTlt8Omyt9tB5pUvqT+QvkaKGdv7fEZFzWoKb1X95LPcYD+YNPqsXBB9v1tiaDd95ageZQU51WVDdslnEYdxckhwMAAA=="
+  },
+  "sameer": {
+    "width": 800,
+    "height": 800,
+    "widths": [
+      640,
+      800
+    ],
+    "alt": "Sameer H. Arora",
+    "credit": "HRV Pharma",
+    "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACQBQCdASoYABgAPu1kq06ppaQiKA1RMB2JQBkTMZeOKy1Vl8YFRI3IJeNo2OmjpI4V75dYAAD+7UOX1cJt9sFp18OsazsljCOwJ8FRcTW1NigW4u9WqvaybuviY+b5+r29Sx3bXcjDRI9QKoS+vpL18NxKsPysPaPgqUEm1irNav1p7NlKRfgbSsehUr4LZyfv77f7oxIqEJ1Ueh3nL4iuIcTjkN/+vhrM798hq7iQH4iFLIAZFQ6zzRPEAAAA"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+deploy-out/
+*.tsbuildinfo
+next-env.d.ts
+
