@@ -2,6 +2,11 @@ node_modules/
 .next/
 out/
 deploy-out/
+.v1-build-stash/
+ship/v1/dist/
+ship/v1/deploy/server.mjs
+ship/v1/deploy/Dockerfile
+ship/v1/deploy/run.sh
 *.tsbuildinfo
 next-env.d.ts
 

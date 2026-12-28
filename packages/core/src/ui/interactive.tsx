@@ -46,7 +46,7 @@ export function Magnetic({ href, children, className, strength = 0.28, external 
 }
 
 /** Infinite marquee whose speed follows scroll velocity (adapted from React Bits "ScrollVelocity"). */
-export function Marquee({ items, className, duration = 40, reverse = false }: { items: string[]; className?: string; duration?: number; reverse?: boolean }) {
+export function Marquee({ items, className, duration = 40, reverse = false, skew = false }: { items: string[]; className?: string; duration?: number; reverse?: boolean; skew?: boolean }) {
   const ref = useRef<HTMLDivElement>(null)
   useGSAP(
     () => {
@@ -54,12 +54,26 @@ export function Marquee({ items, className, duration = 40, reverse = false }: { 
       if (!track || prefersReducedMotion()) return
       const loop = gsap.fromTo(track, { xPercent: reverse ? -50 : 0 }, { xPercent: reverse ? 0 : -50, ease: 'none', duration, repeat: -1 })
       const speed = gsap.quickTo(loop, 'timeScale', { duration: 0.6, ease: 'power2.out' })
+      const lean = skew ? gsap.quickTo(track, 'skewX', { duration: 0.5, ease: 'power3.out' }) : null
+      const settle = gsap
+        .delayedCall(0.15, () => {
+          lean?.(0)
+          speed(1)
+        })
+        .pause()
       ScrollTrigger.create({
         trigger: ref.current,
         start: 'top bottom',
         end: 'bottom top',
         onToggle: (self) => (self.isActive ? loop.play() : loop.pause()),
-        onUpdate: (self) => speed(1 + Math.min(Math.abs(self.getVelocity()) / 400, 4)),
+        onUpdate: (self) => {
+          const v = self.getVelocity()
+          speed(1 + Math.min(Math.abs(v) / 400, 4))
+          if (lean) {
+            lean(gsap.utils.clamp(-10, 10, v / -180))
+            settle.restart(true)
+          }
+        },
         onLeave: () => speed(1),
       })
     },

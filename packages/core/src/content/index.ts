@@ -1,5 +1,6 @@
 import rolesData from './roles.json'
 import postsData from './posts.json'
+import legalData from './legal.json'
 import type { Post, Role } from './types'
 
 export * from './site'
@@ -7,6 +8,7 @@ export type * from './types'
 
 export const roles = rolesData as Role[]
 export const posts = postsData as Post[]
+export const legal = legalData
 export const featuredPosts = posts.filter((p) => p.kind === 'article')
 export const archivePosts = posts.filter((p) => p.kind === 'post')
 

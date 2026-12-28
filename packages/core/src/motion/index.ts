@@ -1,4 +1,5 @@
-export { gsap, ScrollTrigger, SplitText, useGSAP, prefersReducedMotion, finePointer } from './gsap'
+export { gsap, ScrollTrigger, SplitText, Flip, useGSAP, prefersReducedMotion, finePointer } from './gsap'
+export { LabelCursor, TiltField, ExpandMedia, HorizontalPin, ScrollProgress, DrawLines, ZoomOnScroll, useScrollStep, useScrollTo, ScrollKeeper } from './lumen'
 export { SmoothScroll } from './SmoothScroll'
 export { SplitReveal } from './SplitReveal'
 export { Parallax, ImageReveal, CountUp, Stagger, ScrubText, refreshScroll } from './effects'

@@ -13,6 +13,9 @@
     "build": "npm run build -w lumen",
     "lint": "npm run lint -w lumen",
     "typecheck": "npm run typecheck -w lumen && npm run typecheck -w @hrv/core",
+    "build:v1": "node scripts/build-v1.mjs",
+    "package:v1": "node scripts/package-v1.mjs",
+    "ship:v1": "npm run build:v1 && npm run package:v1",
     "package": "node scripts/package.mjs",
     "smoke": "node scripts/smoke.mjs 18700",
     "serve": "node deploy-out/site/deploy/server.mjs"

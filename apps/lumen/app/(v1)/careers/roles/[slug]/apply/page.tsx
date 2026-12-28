@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { roles, getRole } from '@hrv/core/content'
+import { Reveal, SplitReveal } from '@hrv/core/motion'
 import { ApplicationForm } from '@hrv/core/ui'
 
 type Params = { params: Promise<{ slug: string }> }
@@ -24,7 +25,9 @@ export default async function ApplyPage({ params }: Params) {
       </Link>
       <div className="split" style={{ marginTop: 40 }}>
         <div className="stack">
-          <h1 className="h1">Apply for this role</h1>
+          <SplitReveal as="h1" className="h1 is-long" onScroll={false} by="lines">
+            Apply for this role
+          </SplitReveal>
           <p className="h3">{role.title}</p>
           <p className="meta">
             <span>{role.department}</span>
@@ -33,9 +36,9 @@ export default async function ApplyPage({ params }: Params) {
           </p>
           <p className="body">Have your résumé ready as a PDF up to 3 MB. Include your current location, qualifications and experience.</p>
         </div>
-        <div className="form-panel">
+        <Reveal className="form-panel">
           <ApplicationForm role={role.slug} />
-        </div>
+        </Reveal>
       </div>
     </section>
   )

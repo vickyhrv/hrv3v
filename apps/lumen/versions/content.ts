@@ -13,10 +13,10 @@ export const stats = [
 const count = (c: string) => products.filter((p) => p.category === c).map((p) => p.name)
 
 export const portfolio = [
-  { id: 'apis', tag: 'APIs', title: 'Active ingredients', body: 'Active pharmaceutical ingredients for your next filing or supply programme.', items: count('APIs'), image: 'capsules' as ImageName, icon: 'batchCheck' as LottieName },
-  { id: 'pellets', tag: 'Pellets', title: 'Pellets', body: 'Duloxetine pellets, supplied under the same dossier and the same team.', items: count('Pellets'), image: 'blister' as ImageName, icon: 'twinSites' as LottieName },
+  { id: 'apis', tag: 'APIs', title: 'Active ingredients', body: 'Active pharmaceutical ingredients for your next filing or supply programme.', items: count('APIs'), image: 'amberVials' as ImageName, icon: 'batchCheck' as LottieName },
+  { id: 'pellets', tag: 'Pellets', title: 'Pellets', body: 'Duloxetine pellets, supplied under the same dossier and the same team.', items: count('Pellets'), image: 'capsules' as ImageName, icon: 'twinSites' as LottieName },
   { id: 'iv', tag: 'IV', title: 'IV therapy', body: 'Choline chloride, inositol and NAD+ for IV therapy programmes.', items: count('IV therapy'), image: 'sealing' as ImageName, icon: 'network' as LottieName },
-  { id: 'filing', tag: 'Filing', title: 'Regulatory filings', body: home.model.steps[0].text, items: ['Drug master files', 'Dossiers', 'Manufacturing know-how'], image: 'chemist' as ImageName, icon: 'answer' as LottieName },
+  { id: 'filing', tag: 'Filing', title: 'Regulatory filings', body: home.model.steps[0].text, items: ['Drug master files', 'Dossiers', 'Manufacturing know-how'], image: 'dosingBench' as ImageName, icon: 'answer' as LottieName },
 ]
 
 /** The four-step model; each step has its own brand animation. */

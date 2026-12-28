@@ -42,7 +42,7 @@ export function TwinSites() {
         <figcaption>Site one</figcaption>
       </figure>
       <figure className="ts-site">
-        <Picture name="sealing" sizes="(min-width: 900px) 24vw, 46vw" position="55% 50%" />
+        <Picture name="cleanroomHood" sizes="(min-width: 900px) 24vw, 46vw" position="55% 50%" />
         <figcaption>Site two</figcaption>
       </figure>
     </div>

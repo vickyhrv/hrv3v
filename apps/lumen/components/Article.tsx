@@ -1,20 +1,17 @@
 import Link from 'next/link'
-import { formatDate, postHref, featuredPosts, type Post } from '@hrv/core/content'
-import type { ImageName } from '@hrv/core/images'
-import { SplitReveal, ImageReveal } from '@hrv/core/motion'
+import { formatDate, postHref, featuredPosts, archivePosts, type Post } from '@hrv/core/content'
+import { ExpandMedia, Reveal, ScrollProgress, SplitReveal } from '@hrv/core/motion'
 import { Picture } from '@hrv/core/ui'
-
-const art: Record<string, ImageName> = {
-  'the-boos-the-fire-and-the-voice-that-kept-count': 'sealing',
-  'licensed-in-germany-ready-for-europe': 'port',
-  'keeping-clinical-trials-on-schedule': 'microscope',
-}
+import { postImage } from '@/lib/post-art'
+import { Arrow } from './Arrow'
 
 export function Article({ post }: { post: Post }) {
-  const image = art[post.slug]
-  const next = post.kind === 'article' ? featuredPosts[(featuredPosts.findIndex((p) => p.slug === post.slug) + 1) % featuredPosts.length] : null
+  const image = postImage(post.slug)
+  const pool = post.kind === 'article' ? featuredPosts : archivePosts
+  const next = pool[(pool.findIndex((p) => p.slug === post.slug) + 1) % pool.length]
   return (
     <article>
+      <ScrollProgress />
       <header className="page-hero wrap">
         <Link className="back" href={post.kind === 'article' ? '/newsroom/' : '/newsroom/#archive'}>
           {post.kind === 'article' ? 'Newsroom' : 'News archive'}
@@ -22,26 +19,32 @@ export function Article({ post }: { post: Post }) {
         <p className="kicker" style={{ marginTop: 32 }}>
           {post.date ? <time dateTime={post.date}>{formatDate(post.date)}</time> : post.category}
         </p>
-        <SplitReveal as="h1" className="h1" onScroll={false} by="lines">
+        <SplitReveal as="h1" className="h1 is-long" onScroll={false} by="lines">
           {post.title}
         </SplitReveal>
         {post.kind === 'article' && post.summary ? <p className="lead">{post.summary}</p> : null}
       </header>
       {image ? (
-        <ImageReveal className="page-media" from="center">
+        <ExpandMedia className="page-media">
           <Picture name={image} priority sizes="100vw" />
-        </ImageReveal>
+        </ExpandMedia>
       ) : null}
-      <div className="section-tight wrap">
+      <Reveal className="section-tight wrap">
         <div className="prose" style={{ marginInline: 'auto' }} dangerouslySetInnerHTML={{ __html: post.body }} />
-      </div>
-      {next ? (
-        <Link href={postHref(next)} className="wrap section-tight" style={{ display: 'block' }}>
-          <span className="kicker">Up next</span>
-          <p className="h2" style={{ marginTop: 12, maxWidth: '20ch' }}>
-            {next.title}
-          </p>
-        </Link>
+      </Reveal>
+      {next && next.slug !== post.slug ? (
+        <div className="wrap section-tight">
+          <Link href={postHref(next)} className="card has-art next-story" data-tilt="3" data-cursor="Next">
+            <Picture className="card-art" name={postImage(next.slug)} sizes="100vw" alt="" />
+            <span className="kicker">Up next</span>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'end', gap: 24 }}>
+              <p className="h2">{next.title}</p>
+              <span className="card-arrow">
+                <Arrow />
+              </span>
+            </div>
+          </Link>
+        </div>
       ) : null}
     </article>
   )

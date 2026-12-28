@@ -2,36 +2,48 @@ import Link from 'next/link'
 import type { ReactNode } from 'react'
 import type { Item } from '@hrv/core/content'
 import type { ImageName } from '@hrv/core/images'
-import { SplitReveal, Stagger, ImageReveal, Parallax } from '@hrv/core/motion'
-import { Picture, Magnetic } from '@hrv/core/ui'
+import { CircularText, ExpandMedia, Reveal, SplitReveal, Stagger } from '@hrv/core/motion'
+import { EnquiryForm, Picture, Magnetic } from '@hrv/core/ui'
 
-export function Arrow({ external = false }: { external?: boolean }) {
-  return (
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-      {external ? <path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" strokeWidth="1.5" /> : <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" strokeWidth="1.5" />}
-    </svg>
-  )
-}
+import { Arrow } from './Arrow'
+
+export { Arrow }
 
 export function PageHero({ kicker, title, lead, image, children }: { kicker: string; title: string; lead?: string; image?: ImageName; children?: ReactNode }) {
   return (
     <>
       <section className="page-hero wrap">
         <span className="kicker">{kicker}</span>
-        <SplitReveal as="h1" className="h1" onScroll={false} by="lines">
+        <SplitReveal as="h1" className={title.length > 60 ? 'h1 is-long' : 'h1'} onScroll={false} by="lines">
           {title}
         </SplitReveal>
-        {lead ? <p className="lead">{lead}</p> : null}
-        {children}
+        {lead || children ? (
+          <Reveal className="page-hero-foot" y={24}>
+            {lead ? <p className="lead">{lead}</p> : null}
+            {children}
+          </Reveal>
+        ) : null}
       </section>
       {image ? (
-        <ImageReveal className="page-media" from="center">
-          <Parallax amount={10} style={{ height: '100%' }}>
-            <Picture name={image} priority sizes="100vw" />
-          </Parallax>
-        </ImageReveal>
+        <ExpandMedia className="page-media">
+          <Picture name={image} priority sizes="100vw" />
+        </ExpandMedia>
       ) : null}
     </>
+  )
+}
+
+export function Head({ kicker, title, lead, id }: { kicker?: string; title: string; lead?: string; id?: string }) {
+  return (
+    <div className="sec-head">
+      <div>
+        {kicker ? <span className="kicker">{kicker}</span> : null}
+        <SplitReveal as="h2" id={id} className="h2" by="lines">
+          {title}
+        </SplitReveal>
+      </div>
+      {lead ? <p className="lead">{lead}</p> : null}
+    </div>
   )
 }
 
@@ -77,30 +89,62 @@ export function CtaEnd({ title, href, label, note }: { title: string; href: stri
       <SplitReveal as="h2" className="display" by="words">
         {title}
       </SplitReveal>
-      <div style={{ display: 'flex', gap: 24, alignItems: 'center', flexWrap: 'wrap', marginTop: 48 }}>
-        <Magnetic href={href} className="btn btn-orange" external={href.startsWith('mailto:')}>
-          {label}
+      <div className="cta-row">
+        <div className="cta-actions">
+          <Magnetic href={href} className="btn btn-orange" external={href.startsWith('mailto:')}>
+            {label}
+          </Magnetic>
+          {note ? <p className="body">{note}</p> : null}
+        </div>
+        <Magnetic href={href} className="cta-badge" strength={0.4} external={href.startsWith('mailto:')}>
+          <span className="sr-only">{label}</span>
+          <CircularText text="HRV Pharma · The Elements For Life · " size={150}>
+            <span className="cta-badge-core">
+              <Arrow />
+            </span>
+          </CircularText>
         </Magnetic>
-        {note ? <p className="body">{note}</p> : null}
       </div>
     </section>
   )
 }
 
+const cardArt: Record<string, ImageName> = { 'HRV Pharma': 'atriumLobby', 'NHG Pharma': 'amberFacade', 'Phatebo GmbH': 'hamburgPort' }
+
 export function Cards({ items }: { items: Item[] }) {
   return (
     <Stagger className="cards-2">
-      {items.map((c) => (
-        <Link key={c.title} href={c.href ?? '#'} className="card">
-          <h3 className="h3">{c.title}</h3>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'end', gap: 24 }}>
-            <p className="body">{c.text}</p>
-            <span className="card-arrow">
-              <Arrow />
-            </span>
-          </div>
-        </Link>
-      ))}
+      {items.map((c) => {
+        const art = cardArt[c.title]
+        return (
+          <Link key={c.title} href={c.href ?? '#'} className={art ? 'card has-art' : 'card'} data-tilt="4" data-cursor="View">
+            {art ? <Picture className="card-art" name={art} sizes="(min-width: 760px) 50vw, 100vw" alt="" /> : null}
+            <h3 className="h3">{c.title}</h3>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'end', gap: 24 }}>
+              <p className="body">{c.text}</p>
+              <span className="card-arrow">
+                <Arrow />
+              </span>
+            </div>
+          </Link>
+        )
+      })}
     </Stagger>
+  )
+}
+
+export function Enquiry({ title, text, topic }: { title: string; text: string; topic: string }) {
+  return (
+    <section id="enquire" className="section wrap split" aria-labelledby="enquire-title">
+      <div className="stack">
+        <SplitReveal as="h2" id="enquire-title" className="h2" by="lines">
+          {title}
+        </SplitReveal>
+        <p className="lead">{text}</p>
+      </div>
+      <Reveal className="form-panel">
+        <EnquiryForm topic={topic} />
+      </Reveal>
+    </section>
   )
 }

@@ -13,10 +13,10 @@ export const viewport: Viewport = { width: 'device-width', initialScale: 1 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body>
         {children}
-        <VersionSwitcher />
+        {process.env.NEXT_PUBLIC_HRV_SITE !== 'production' && <VersionSwitcher />}
       </body>
     </html>
   )

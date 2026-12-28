@@ -1,18 +1,16 @@
 import Link from 'next/link'
-import { home, countries, featuredPosts, postHref } from '@hrv/core/content'
-import { images, type ImageName } from '@hrv/core/images'
+import { home, countries, featuredPosts, postHref, services } from '@hrv/core/content'
+import { images } from '@hrv/core/images'
+import { postImage } from '@/lib/post-art'
+import { v1 } from '@/lib/v1-photos'
 import { SplitReveal, ScrubText, Parallax, CountUp, Stagger } from '@hrv/core/motion'
-import { Picture, Magnetic, Marquee } from '@hrv/core/ui'
+import { Accordion, Picture, Magnetic, Marquee } from '@hrv/core/ui'
+import { faq, portfolio } from '@/versions/content'
+import { CapsulePath, ExpandPanels } from '@/components/interactive'
 import { TwinSites } from '@/components/home/TwinSites'
 import { HeroCinema } from '@/components/home/HeroCinema'
 import { ModelStory } from '@/components/home/ModelStory'
-import { Cards, CtaEnd } from '@/components/blocks'
-
-const newsImage: Record<string, ImageName> = {
-  'the-boos-the-fire-and-the-voice-that-kept-count': 'sealing',
-  'licensed-in-germany-ready-for-europe': 'port',
-  'keeping-clinical-trials-on-schedule': 'microscope',
-}
+import { Cards, CtaEnd, Head } from '@/components/blocks'
 
 export default function Home() {
   return (
@@ -20,7 +18,7 @@ export default function Home() {
       <HeroCinema />
 
       <section className="section-tight" aria-label="Where HRV is present">
-        <Marquee items={countries} />
+        <Marquee items={countries} skew />
       </section>
 
       <section className="wrap twin" aria-labelledby="twin-title">
@@ -60,16 +58,42 @@ export default function Home() {
           </p>
         </div>
         <Parallax className="fire-media" amount={16} style={{ borderRadius: 'var(--r-lg)' }}>
-          <Picture name="labCorridor" sizes="(min-width: 900px) 55vw, 100vw" />
+          <Picture name={v1.home.fire} sizes="(min-width: 900px) 55vw, 100vw" />
         </Parallax>
       </section>
 
       <ModelStory />
 
+      <section className="section wrap" aria-labelledby="portfolio-title">
+        <Head kicker="Portfolio" id="portfolio-title" title="Four lines, one dossier." lead="From the first filing to the finished product, with one team answering for both." />
+        <ExpandPanels
+          items={portfolio.map((p) => ({
+            id: p.id,
+            tag: p.tag,
+            title: p.title,
+            text: p.body,
+            image: p.image,
+            meta: p.id === 'filing' ? 'Services' : `${p.items.length} listed`,
+            href: p.id === 'filing' ? '/services/' : `/products/#${encodeURIComponent(p.id === 'iv' ? 'IV therapy' : p.tag)}`,
+          }))}
+        />
+      </section>
+
+      <CapsulePath
+        id="path-title"
+        kicker="Process"
+        title="Filing to supply."
+        lead="Five checkpoints, with one team answering for every one."
+        steps={services.steps}
+        images={[...v1.home.process]}
+        cta={{ href: '/services/', label: 'See how we work' }}
+      />
       <section className="section wrap" aria-labelledby="facts-title">
-        <h2 id="facts-title" className="h2" style={{ maxWidth: '18ch', marginBottom: 64 }}>
-          A group built so supply never rests on one building.
-        </h2>
+        <div className="sec-head">
+          <SplitReveal as="h2" id="facts-title" className="h2" by="lines">
+            A group built so supply never rests on one building.
+          </SplitReveal>
+        </div>
         <div className="facts">
           {home.facts.map((f) => (
             <div key={f.label} className="fact">
@@ -86,7 +110,7 @@ export default function Home() {
 
       <section className="band" aria-labelledby="partner-title">
         <Parallax className="band-media" amount={12}>
-          <Picture name="port" sizes="100vw" />
+          <Picture name={v1.home.partnerBand} sizes="100vw" />
         </Parallax>
         <div className="band-card">
           <SplitReveal as="h2" id="partner-title" className="h2" by="lines">
@@ -102,30 +126,25 @@ export default function Home() {
       </section>
 
       <section className="section wrap" aria-labelledby="group-title">
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'end', gap: 32, flexWrap: 'wrap', marginBottom: 48 }}>
-          <h2 id="group-title" className="h2">
-            {home.group.title}
-          </h2>
-          <p className="lead">{home.group.text}</p>
-        </div>
+        <Head id="group-title" title={home.group.title} lead={home.group.text} />
         <Cards items={home.group.companies} />
       </section>
 
       <section className="section-tight wrap" aria-labelledby="news-title">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'end', gap: 24, marginBottom: 40 }}>
-          <h2 id="news-title" className="h2">
+          <SplitReveal as="h2" id="news-title" className="h2" by="lines">
             From the newsroom
-          </h2>
+          </SplitReveal>
           <Link className="link" href="/newsroom/">
             All stories
           </Link>
         </div>
         <Stagger className="news-grid">
           {featuredPosts.map((p) => {
-            const img = newsImage[p.slug] ?? 'tablets'
+            const img = postImage(p.slug)
             return (
-              <Link key={p.slug} href={postHref(p)} className="news-card">
-                <div className="thumb">
+              <Link key={p.slug} href={postHref(p)} className="news-card" data-cursor="Read">
+                <div className="thumb" data-tilt="6">
                   <Picture name={img} sizes="(min-width: 900px) 33vw, 100vw" alt={images[img].alt} />
                 </div>
                 <span className="kicker">{p.category}</span>
@@ -136,6 +155,16 @@ export default function Home() {
         </Stagger>
       </section>
 
+      <section className="section wrap split faq-sec" aria-labelledby="faq-title">
+        <div className="stack">
+          <span className="kicker">FAQ</span>
+          <SplitReveal as="h2" id="faq-title" className="h2" by="lines">
+            Questions, answered.
+          </SplitReveal>
+          <p className="lead">Our team answers every enquiry directly.</p>
+        </div>
+        <Accordion className="faq" items={faq} />
+      </section>
       <CtaEnd title="Which molecule are you planning for?" href="/contact-us/" label="Start a conversation" note="Include the product and destination market so we can bring in the right team." />
     </>
   )

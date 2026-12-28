@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { primaryNav } from '@hrv/core/content'
+import { ThemeToggle } from './theme'
 
 export function Header() {
   const pathname = usePathname()
@@ -53,9 +54,7 @@ export function Header() {
             ))}
           </nav>
           <div className="header-cta">
-            <Link href="/careers/" className="btn btn-ghost">
-              Join us
-            </Link>
+            <ThemeToggle />
             <Link href="/contact-us/" className="btn btn-primary">
               Contact <span className="dot" aria-hidden="true" />
             </Link>

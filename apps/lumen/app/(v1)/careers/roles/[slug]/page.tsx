@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { roles, getRole } from '@hrv/core/content'
-import { SplitReveal } from '@hrv/core/motion'
+import { Reveal, ScrollProgress, SplitReveal } from '@hrv/core/motion'
 import { Magnetic } from '@hrv/core/ui'
 
 type Params = { params: Promise<{ slug: string }> }
@@ -20,6 +20,7 @@ export default async function RolePage({ params }: Params) {
   if (!role) notFound()
   return (
     <article className="page-hero wrap">
+      <ScrollProgress />
       <Link className="back" href="/careers/#roles">
         All openings
       </Link>
@@ -32,13 +33,16 @@ export default async function RolePage({ params }: Params) {
         <span>{role.type}</span>
       </p>
       <div className="split section-tight" style={{ paddingBottom: 0 }}>
-        <aside className="stack">
+        <aside className="stack apply-panel">
+          <span className="kicker">About this role</span>
           <p className="lead">{role.summary}</p>
           <Magnetic href={`/careers/roles/${role.slug}/apply/`} className="btn btn-orange">
             Apply for this role
           </Magnetic>
         </aside>
-        <div className="prose" dangerouslySetInnerHTML={{ __html: role.body }} />
+        <Reveal>
+          <div className="prose" dangerouslySetInnerHTML={{ __html: role.body }} />
+        </Reveal>
       </div>
     </article>
   )

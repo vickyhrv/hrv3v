@@ -16,3 +16,12 @@ html.lenis, html.lenis body { height: auto; }
 .vswitch-short { display: none; }
 @media (max-width: 480px) { .vswitch-opt { padding: 0 12px; } .vswitch-full { display: none; } .vswitch-short { display: inline; } }
 @media print { .vswitch { display: none; } }
+
+.nf { --nf-bg: #f4f5f3; --nf-ink: #101214; --nf-accent: #c2460e; min-height: 100vh; display: grid; place-content: center; gap: 20px; padding: 24px; background: var(--nf-bg); color: var(--nf-ink); font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; text-align: center; }
+.nf p, .nf h1 { margin: 0; }
+.nf h1 { font-size: clamp(2rem, 5vw, 4rem); letter-spacing: -0.04em; line-height: 1; }
+.nf-kicker { color: var(--nf-accent); font-weight: 600; }
+.nf-links { display: flex; gap: 24px; justify-content: center; }
+.nf a { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+html[data-theme='dark'] .nf { --nf-bg: #121110; --nf-ink: #f2f0ec; --nf-accent: #ff8a5c; }
+@media (prefers-color-scheme: dark) { html:not([data-theme]) .nf { --nf-bg: #121110; --nf-ink: #f2f0ec; --nf-accent: #ff8a5c; } }

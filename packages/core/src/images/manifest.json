@@ -79,9 +79,9 @@
       2560,
       3840
     ],
-    "alt": "Aerial view of a shipping container terminal",
-    "credit": "CHUTTERSNAP, Unsplash",
-    "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBWAO4FvzIbwr9eDntQOiv0g2IAA/oeXymGRzqHpdmIWw5yWdDX8w6FmetmMqBaOCuf1AV7jv3uRit0v8gUwFQcQoLtNQHhBzlLgarYeW6CF54sSGUkgcpaOhnEXTmHh4fe46asQ6zNemc2parOVRtlyXq2hC2NfBRvp+IXpF8tbbmNLdO1pmLA0vpFYqOiE4Hg17u0sTdGBadZhmoDYjQNSeADmHEAAAA=="
+    "alt": "Container ships and cranes across a global shipping harbor",
+    "credit": "Pexels 39362393",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwBACdASoYABAAPu1kqU4ppaOiMAgBMB2JYwCdMoMnJEmQhMgAUb5p0wAA/q9sxDjAq9KonTf9QgPZsPFon16FURXTzSl81FjbPLRnMIAWrwfusf2nWAAA"
   },
   "labCorridor": {
     "width": 3840,
@@ -153,6 +153,776 @@
     "credit": "cottonbro studio, Pexels 6208943",
     "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwC7MoAB7gOjdXyv2scWsmAA/i8URi1W+9uSd0bfOEhS4erWOI21v9+2fcwAtdmbgreMUNqc/WDj2UZPRUsICKhLsI/0apG+eftVGL4Ap4YOpQKXsQF2bPeoXMi8L/EzwAisN2VFy27QRKXABL3Pw8sdgAAA"
   },
+  "precision": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Gloved hands placing a sterile amber glass ampoule onto a stainless tray",
+    "credit": "Pexels 13060612",
+    "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZwAAPHeTExRfm5ofgKaaUqYAAP5T7CfN76bqcGxTOlLMJIxVTjAaqvntKvz/K/zpnp2Gi+kxs9k0KEHXUidw8qTQkXSEOW/ggF6woBys23qmq+/W6uggDLerC4cFvBCwvuRYMaP4FY5Ch7Ax+UKxwEAAAA=="
+  },
+  "amberVials": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Warm-lit amber glass pharmaceutical bottles on a dark timber surface",
+    "credit": "cottonbro studio, Pexels 6037594",
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABQBACdASoYABAAPu1iqU2ppaQiMAgBMB2JQBOmUDX/wGgkEKEEa2yBmXmAAP5xvmAgvYXOL+PPJWbK59gWAIcAUk9pYkWCK2mTktvmv8LVLU6QaxFm2GjyIqcJu5+E2+2GTtgzcFg/Hfj0SQy0SAAA"
+  },
+  "hplcCarousel": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Autosampler carousel holding sealed glass analytical vials",
+    "credit": "Pexels 9259963",
+    "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASoYABAAPu1iqU2ppaQiMAgBMB2JYwCdAB6JcAeH4MWMWA9qFAAA/pQ0Ra+rjoMNvPRTUSLnm5eUQ3Gqt5TOmOb87xNv2nStX0SjuotaAlo+D7tFKjbY84pyY9Bq1jk6fpwG8g38L/Zr72gponCJdu9AirLB44i728bWNFtZyDxdNAAA"
+  },
+  "pharmaQc": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Pharmaceutical quality control analysts running testing equipment",
+    "credit": "Elements Interactive, Pexels 37889383",
+    "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOgMXrb3hNKT+aAeBrNPAD+rwCE3n/cyh47cFtbduvYQk0b5qssl5xbmSjDAMN/LGXUPSj9nm/47OxkQiZoZk17SMxBwCQDT7lPe1ciJSG5CqdqK+Dot2e90Dv5IJd3D9Z1C/iBq9SxebEzbdZ/QlPvOyZm38HJUg6vorIAAA=="
+  },
+  "batchReview": {
+    "width": 3840,
+    "height": 2563,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Two scientists reviewing batch records beside automated analysers",
+    "credit": "Pavel Danilyuk, Pexels 8442146",
+    "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZwC2yYv+7fyUIL8ML85L9pS2MgAA/urWRAaO8/V7yuiavylOxu4oC2Hty9/XlZWSLXbTfd5whFQcm0sDrgWpEEyKBamh9yiKldqQnKMZpHmNJ/JyqYhy/4RKrvaA6lQ7QXLDHJZOMpjBM0bHVGkv0ExsEqe2XG+Qp+UnbdgAAA=="
+  },
+  "dosingBench": {
+    "width": 3840,
+    "height": 2574,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Laboratory analyst pipetting samples into glass reagent bottles",
+    "credit": "Yuri Shkoda, Pexels 10514834",
+    "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOgA8m8EiECgx7GqYBSfQAA/mV6J6OcJulsQTTWjm5Lzofi/iLVjxLo/g7ie36Glk+nT/5Ua50CdwDMf+9nAlMM8PjUKD0XfVjCpO664WTMiolbhuLRM3cz0M1Pigpqdb05TSc5Ok4KehvMLpAK0rGHOsuJZYpMaime8cJJRgAA"
+  },
+  "reagentBottles": {
+    "width": 3840,
+    "height": 2561,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Scientist in sterile uniform inspecting amber reagent bottles and flasks",
+    "credit": "Ivan S, Pexels 9628857",
+    "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQDA3dwLgEP3JAV1DE5ZttNgAP7v8t7avTOOsmF3ZyGKRlug/sL3IioBniLrWDxU6Xph3vzw1yQc6DZz90hylPof7paV1IB5ruKoHLhTC3It9tZeyMpjZJOaEl51e+mwM1ph9k7PP2TKu8Va/9V4V2oZQolx1z48WcSP7OfuJ1sNSldAKMiPqfhuPMJl0G9CiNsxM5KUhqAA"
+  },
+  "labGlassware": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Erlenmeyer and volumetric flasks arranged on an analytical bench",
+    "credit": "Pexels 8471963",
+    "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwC7AYy8qBvethU7C7sCnLqAAP7KJpps3PfyScDKPVMewqiQPJIkSR5ElCi8ftoZUidVebt7ELSyQRJHmRmf9hrByQwKFY/t6PmwehdAub2o26+8qO3Gv1nNMDvXozbX0rVrHwO9B/QGjxGV4Gzu7ydC19RJkO6oF6ADFbCjYo4A"
+  },
+  "benchTitration": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Gloved hand measuring solution in a volumetric flask beside glass beakers",
+    "credit": "Pexels 8540821",
+    "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbABTBkgA8+p/QJbWxlNwlEgStAD+SL34oFVEmhRDZJynRVpUWz1VlYz0J8VkTI3GAeotUSifEDdK+Zv10f7i+nW0xus0MtEco54VsbtX+00CW/mEyDK/tn8vX6H3OC5xzTN+50+zy58h91suVIDEdLC4O8R2QhGHSuQMmFB3adgCTfSvmhNI0VdjqsvLCko2Udv04Ffxqv2elG1bmzig8gAAAA=="
+  },
+  "capsuleTray": {
+    "width": 3840,
+    "height": 2160,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Gloved hands filling pharmaceutical capsules in a precision tray",
+    "credit": "Pexels 11589208",
+    "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JbACdMoGv/gNodGZCxlNSN75egAD+Zn1gzDVr4xz3VGAqdVeVDpR3EcERnGnDARECzaXxpYTlZuV+d46MViepUp7fMZBLwWK/QtVFrI74A3y6MfI/ovcjzDct2u0gEZytegsnkqVPFB/eHHhrp2ArJjP0mqSvobZRK8MdrN+SeNeevKQ2KfKzgAA="
+  },
+  "dosageForms": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Pharmaceutical capsules, blister packs, and amber bottles",
+    "credit": "Atlantic Ambience, Pexels 4169384",
+    "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoADJ5Nggs4AV+FhkLNtk4zAAP7U+d5qIy02wyTPNkbk3T2aIxIJV36MAg43dTI+3yvEEF1yqmcYWpv8gM5iu9eOJuy6htKkwjZFAMAZrmAQTd8FSyrTwf/JfTIk0hrBIlaBckFvGQVvACuJyyglYRPo6mXEqKBnyN/H94HWOIJ67frhpI3mmG0I0K4AAA=="
+  },
+  "condenserBank": {
+    "width": 3840,
+    "height": 2160,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Row of glass spiral condensers in an organic synthesis laboratory",
+    "credit": "Kleison Leopoldino, Pexels 32769363",
+    "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZQDCgBk/dlxMPOTz+eq4QwAA/DUnYgf6DnWv97M6oi+kagQ/hqZkTCj8XwV3TUKtpg3G+3YNNMi6Z1BUdXs7LjSeT3L4PKVtY1VhmagD7oScvfMxWhoC/wgV4ovTJFjtKOq+ZxchJtTcA0N/CVeA2TyDdrPsocH02XrNQAA="
+  },
+  "digitalPipette": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Chemist operating an electronic multichannel pipette beside dissolution vessels",
+    "credit": "Engin Altundag, Pexels 6525852",
+    "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAABQBACdASoYABAAPu1iqU2ppaQiMAgBMB2JZgCpABQyJAC1Z087zwsfofjgAPw3BRld22MuTZgd08bibbaHUk8BirYt9vssnUTo0yL+CMRXiP1KQpSnaf4tVT7bBDs5v6dMGg91Lvz/pekCZt0j6iUeN5sjvDQwPNp9NLrzBlnQbTp1UyPaPOUYaGFfoddbjfa1Ry+2CdbDT1PJr7pzkWnT/6OTP5LZSgHiXcZTKjLrBSXeU8PFdQAA"
+  },
+  "analyticalPipette": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Analytical chemist pipetting clear reagent beside volumetric glassware",
+    "credit": "Maikol Herrera, Pexels 38145554",
+    "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZACsIKnCU29d7Dq3piOPcNgAAP6xyGnJJcvKy1oQij145pz6HjblbFMCYGQdc3q5JaEi2X/c+MGxFeJ7UTtSVBSFXeA1DOC6sD30l+TOpyr22VmvXb5r/P7hUOWfk3YeoMWm8eO7ZQQq4U/TAK61zv20nNWQvF1G5c+kSAAAAA=="
+  },
+  "tyvekSample": {
+    "width": 3840,
+    "height": 2561,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Cleanroom specialist in Tyvek suit inspecting a sealed sample vial",
+    "credit": "Jan Kopriva, Pexels 10878605",
+    "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZACdMoC2AAo5dA4OJ0LhHvgMbtoAAM3HoervQhtb+jfEWsCJloaVfPWjlqGMuj68M/idkowz28ZpziEM0fEPCbwI1u5Dm1QV6BBeHw8nvzuUkrmCBdqpbtaEtynRZU+8LbwgicOu9mGv2sQ3+UhkjxeN9fXhodHcrbLCNkJKezT1zWTYlT+kAAA="
+  },
+  "chemistsReview": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Two chemists examining solution flasks at a laboratory bench",
+    "credit": "Pexels 8540832",
+    "blur": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdAYw6zmLNngFG6r8CmFOEOcQAAP7TlpSkuJof0k7e87M2aNeknBqpVhr5/W8DcU7b6Z5Um+65oak435hJBURDgnFccACMoUFBAsn+PaU8DUDTAqD+ChA6VAivX5pNiJhOhjNFE8E2acsvUyR1njGSsTDqD/ZGnRGCpEfb2QZi2MHA226BxRjkrvmV8yNj6oz6/fnOWwqdDg0AAA=="
+  },
+  "microscopeLab": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Researcher examining a sample under a laboratory microscope",
+    "credit": "Edward Jenner, Pexels 4031416",
+    "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBdkFTwXYtwlEmNz+37ZB1GdTMqho4AA/vKzxx5lrs2sAYZFkcxApN3db5DXz6Nxs3KGuW6rWZKG/1ReN+JXssUqet5W9nucNCifCQTaKwyremqydXaJ/Lru+t570ZmkHTpDu5TQj8xAG/VmsAQu9SslWHmzZMwhYAAA"
+  },
+  "microscopeFocus": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Gloved hands focusing an analytical microscope beside a laptop",
+    "credit": "Edward Jenner, Pexels 4031654",
+    "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQAJwA3QBLq7+NYDwvSC/KIAAzjk2v4jhXgQbEcx5rzY4eV1fZEN9HwByQ9maQvGr7ByulfHYKnuvEdC/Hltb33PSsGTwlKyQvvGxyzqdfJOFxPLRJV9wEyOe498cI6Qbuj2HReGfHeF5APf4A3h4nFAE81F4oWZMasAA"
+  },
+  "amberShelf": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Pharmacist inspecting an amber glass medicine bottle on a dark shelf",
+    "credit": "cottonbro studio, Pexels 8657301",
+    "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQC7B2gAOIWgEtE9RaIS8QAA/jR9lLel9Lmn78LOjcrBGEQtHuzZNM5LqffDddI0YFbhdzM3VMPMLPlmxLCr5OTmOH/VVMtYZQ1IkoiFxDhYljzDPZ3U4RNzA5SUnDmncpcoI38uxQ8MTRGcn6QTxCjKN2taUzMZXIAO8GWB+CtAgHUAAA=="
+  },
+  "euPharmacy": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Two European pharmacists reviewing clinical medicine bottles together",
+    "credit": "cottonbro studio, Pexels 8657370",
+    "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQBbZO4AY2LHzPnzRSpqAAP7lCzEVHu0LPCWyRRg0rdAjCvd1VPjpSgqtjYGoozLwNC36GaSkOwE+aTm8IGn+GzsqP0A/MWP2Y14/j+hq9LjKO2/Ity9xd5MXHJt7NnAv7bseWjt0eKIf4G3EJClCuknP2XmlLAA="
+  },
+  "cleanroomHood": {
+    "width": 3840,
+    "height": 2563,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Technicians in sterile white cleanroom suits working inside laminar flow hoods",
+    "credit": "Pavel Danilyuk, Pexels 8442447",
+    "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwCdAB6EL1jERDk+ff7HmeQA+KHjU1AkOCYbImk2nSplZjqV6EdWdrwEXPTKnyqVEdf1iYZzVpmHMIhETV+XXMzVfBXa+sDWDPxpKTXnpBsT7ilTZq+3UefMSRkJuDA4mC+eUJ0xqFF29Y8DtvhLhndgGZQ0+iy4hYUTmgAAAA=="
+  },
+  "cleanroomWalk": {
+    "width": 3840,
+    "height": 2561,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Cleanroom technician moving equipment along a sterile isolator corridor",
+    "credit": "Pexels 5118462",
+    "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQDKAdbMTRUZC8hiOT5BvU314AD+3sU9h2aR48p6trTM49WPPSY7skz9m9j3cZME6h59MGZnJ3QKvpqmmy0KnL7qG+AbAGprx1UZOHs91hrciLHud10BXfhCGOLKsbn13HMUn0pM5UwiNzngAA=="
+  },
+  "plantDusk": {
+    "width": 3840,
+    "height": 2873,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Stainless steel process storage tanks and overhead piping at dusk",
+    "credit": "Pexels 5411674",
+    "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBQCdASoYABIAPulcqE2pJKOiN/VYASAdCWUAwcwQ7UNAHlCdQAHTJPTBuTcBmx/NMAD+6oKesAmJ3+v9dIgK8bOEpZqqIGdCN0BAkQ1HTM9P447Rn/X0eshGaxY/vyMTCLddo8GMlkj5tMUQutkNE5A2C6lLAGCwpUliyC+kmg1CGGNfRjrHQjsYJA2AAAA="
+  },
+  "steelReactors": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Stainless steel reactor vessels with orange valves inside a process hall",
+    "credit": "Daniel Dan, Pexels 7598915",
+    "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwC2ydwAx4u3oxCqqB+hCpIcAAD+t9Y9yoDPd/gnjzZYoIZa8Fp4IJh1HLNcN0SoKt0OhjBIqgG59F0l70VyRQ9h0GryAn0RN8gcGyjZuhJIpyfdpPQQOoiRuqjBbRdvWX7IbJqWdrznxPsT24CCqonIsZH6N/lN+uPTyx2yUyyCU3cwu5+WyMbm/p4D8sv1CUPogAA="
+  },
+  "vesselHall": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Symmetrical hall of stainless steel industrial process vessels",
+    "credit": "Mark Stebnicki, Pexels 17765433",
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoYABAAPu1iqU2ppaQiMAgBMB2JYwCdAB0yUZ8WRFStsQ4Ew3AA4kD9XLhFPRa+CGZ6+XXqGdtz7y3LoEBNtA4/uMC/3d8lrtF3YRhozlq0MTbQF+Y1PPCRz1W8VHhSTqgtQO+ykGPQ4QMgMmQl2F0Xej+fh4qpwAA="
+  },
+  "modernHall": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Clean modern industrial manufacturing interior with overhead utility piping",
+    "credit": "Pexels 37602851",
+    "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JZwC/OCIfmuvi/Gv2ImvgAPYn53b6PUyM6epqIbkobycx3utzNXMsemt7E3H+pmnTaZmv2GxNjNlKhthOEWi7EQad2Bv5chBbF9TI6DvVPAU7DYBSnAipgkRLfAhkNcQNPUGA39zpyiwpB68W9AAA"
+  },
+  "apiWarehouse": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Pharmaceutical raw material warehouse with orange racking, drums, and forklift",
+    "credit": "Elements Interactive, Pexels 37912780",
+    "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JYwAAXx8Pq/7YfbzpeT2AAP7byymiXm35BWXh3IfNysUkaf5OLfV0SFVKX6/l5vCvzRJ5M0FKEWLmjQX0bZJWQDpZVcQk+1D3ywIjCX+NVKhHYqA7fZbIIhAHB5lJ8Ol6S+3ErDYFJnr2sbVHNx75x2yMq3Vv465QmdXzZZH3iOzdFS9xrX+xAG6NgAQcnlwZoAAA"
+  },
+  "logisticsHub": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Industrial warehouse aisles lined with orange storage racks and pallets",
+    "credit": "Pexels 4483610",
+    "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZACdMoCGABM29m/z0/p6qYAA9VKWjVBbI/CW2m2xkn245xqYBRPrUNtt/gSw5oTTvEwaBxES8iJxNn8X+kPJKj7ZQA9UYRIyadfcMnTYhAPOFZqhQEB3reHkrDPwxxu1AqXNmIvpdlkTf/BUbMIrG9c6ubcHg2+CfjiOde9zRAzXID+clMdOOcOmHETTTjiCqFC7Yt+AlhRUdVylgAAA"
+  },
+  "hamburgPort": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Cargo vessel and port cranes docked in Hamburg harbour",
+    "credit": "Wolfgang Weiser, Pexels 30825820",
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoYABAAPu1iqU2ppaQiMAgBMB2JQBYhlThgUgHvPa1Y5eDKVAAA+lXaJhbJwYqEDnAYJhM1AlsYktadXQrGrRs7mwwGTfNp2vMpJ5XgT4MTAJ/Ew3GPXOoK8fG77gvBgdQmc3oYOWTYlvi4AAA="
+  },
+  "terminalMono": {
+    "width": 3840,
+    "height": 2160,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Monochrome view of a container vessel and gantry cranes at a European port",
+    "credit": "Wolfgang Weiser, Pexels 30350734",
+    "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JaQAIEAPM7mJRG1nwS3fMbEeQAP5bYVFPGWW/HMHpHEJiW+yWAL+XAjszapUTjoe/1oZuXl0GTQTCgeZRH0V9XsopCPXjuHpuzSxoWJQuaB+gBtRtmjj9+OtLvFbD2yG6B9+AAAA="
+  },
+  "cargoHarbor": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Container vessel with port cranes in soft daylight",
+    "credit": "Bastian Struck, Pexels 36062754",
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoYABAAPu1iqk4ppaQiMAgBMB2JZQC7ACHcmTcQLBRFa+xgQAD+3ohmFgyXH1C3hJ4z/lJ0wISZdh71TdjJgJWxgGBshseP/+bk7Rx7PzJcNO+7OFjRY0E0ceZlbZf9c6Y7IufVO4We6Lrpm73QLoQhzxqAAA=="
+  },
+  "reeferTerminal": {
+    "width": 3840,
+    "height": 2563,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "High-angle view of temperature-controlled shipping containers and logistics cranes",
+    "credit": "Diego F. Parra, Pexels 24244230",
+    "blur": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwCAANEE56Mt4j+Qjpxs9O8tuFJwAP200K+i2W1Nw0oD0bpplatmUnobKSkCDPfAcc0Ag2/R21f7orrR2EWd2ip2OCsKEXNcRWUN/w3e8E0wFyuDJSiNu8RyPjdwfwwmtURD4AA+ZUhoeJRrQDuXcIcOqKLBUDBwoyBDuFRA25u7+jrSWYiacsmKj+sY32hPaNBZ0grajtz4AAA="
+  },
+  "glassBoardroom": {
+    "width": 3840,
+    "height": 2742,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Modern glass-walled conference room with oak flooring and skyline views",
+    "credit": "Rana Matloob Hussain, Pexels 34823909",
+    "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACwBACdASoYABEAPu1sq1EppaOiqAqpMB2JZQC2yA3uYjpRBmntee0yKP/Wb/cAANv16WYJC/YiKAzuKgiDcEXW19DLWCX5v5nwiLIsSEf5JQBj3YojLuB9NRM92sdILRuN7kAimrqrcOC8Zm6kxBXLXDXRw//0+eO8sR8kO9oocFFvyJ4cJHiUHTtJP5UWGwAAAA=="
+  },
+  "officeDesks": {
+    "width": 3840,
+    "height": 2880,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Diverse corporate team working at contemporary workstations by skyline windows",
+    "credit": "Misbaa eri, Pexels 31709104",
+    "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACQBQCdASoYABIAPu1qrVCppaQiqAqpMB2JZQCdIUwguwy3iTcpk9Y7Y9RSPrF/nzArjdXUwADxwbl+qtik9ZrOyxTsImQFH+ZBC2PXQZLe7Eymi3iV4ms1Ps+7NPbGf3Brv4287W3gAp4k8gFyMSMlXqqwaoVtm4XYyBOkcrtUI2QYoi7tl7QLS+pEQ8cvaNxLWy38H2YY7m7QfWdbP1ums0C9zIQ5tIdo/QPoTspC/nuvYoo2wAAA"
+  },
+  "openOffice": {
+    "width": 3840,
+    "height": 2555,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Warm sunlit open-plan office with colleagues working at desks",
+    "credit": "CadoMaestro, Pexels 1170412",
+    "blur": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAAAQBQCdASoYABAAPu1iqU2ppaOiMAgBMB2JZACdMoMxpnAFrVKkteP+ubumSeyX0xeAAP55OxMRe5xjTMWGEdpVw+DpDJlc/8IvwJnGHCo/XaXyNAHBpRRscTQDujzzLAzVLfO7JtPzuV4X0eCq+69WE1uLq9BIbB/F699GvxhIS5FbH/9W8HF1DnyMldw9omHe8zqN8Um4p70l6psBHGbe6kaMJk6e9y82/YNSIEh807fD97XtyjffFW5rL+ktsNTsBwlXETU2bWTaSzeBV62Ov8AAAA=="
+  },
+  "windowWorkspace": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Two colleagues working at a timber desk beside curved glass windows",
+    "credit": "Thirdman, Pexels 7653465",
+    "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACwAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JQBOgA21pG2ElJ8ti6AD7I1kLHoovKaYI7/3HCt5LAyHjfZuvPWaEiEAOJiM+voYjXWbWHBK8PqHJJ7cpymqYyxhSstGX6crxAYfLK9mJ7aWNTHT8eMJA/kH/KEIXfYXC23vk8p1/5eAiqZ/+3C8dMRg9VLhjVhUFDVQyxE0mSEXazEAAAA=="
+  },
+  "teamTable": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Diverse colleagues collaborating with laptops around a warm wooden table",
+    "credit": "Matheus Bertelli, Pexels 18999146",
+    "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCdMoC4AKCkQrsNz/EvcPFEwAD+xB1sVresRkSBIWisvud2/1Gwt0g+cjBSd9YketlJzPzIfr7Jy919wxD9VqQxQuIDZJbMsSTlGQgMS+0f3nOmsQhkAQSavsYVC3wOT6aVUNc5o45e11EkiT8d12tpRBGgqcFqk1PrcsWLrNlOL/Nji/hsVuaVAoq9cRaetXlljC4dFMjsaRzEp424eJoPG31AAAA="
+  },
+  "strategyRoom": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Team reviewing strategy on a flipchart in a daylight conference room",
+    "credit": "MART PRODUCTION, Pexels 7255389",
+    "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZwARQB1JTVpke/axKJ+yxstEVAD+s0Rlwfmjnk3X2cREL5WjjImu31lVfrZ2dPxZziAO0cpgMADtnyZGYfBNxNqU+EaqgWj81P32Xq0/PG/SzHpsHKGSi46sQMv9wd+g2n0kPjLuX4GcvgwsshXtz+SqTMllm6qmjWzCYWz1AuLERsbwjEwkAAA="
+  },
+  "workspacePods": {
+    "width": 3840,
+    "height": 2742,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Contemporary wood-accented open workspace with private focus booths",
+    "credit": "Rana Matloob Hussain, Pexels 35203646",
+    "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAADwBACdASoYABEAPu1ur1IppiQiqAgBMB2JYwC/RBLwEVRQsyFBl/tMROpvMUJsDlgA/dFJB1e/pkJTeHGcZZLjown3Ox0YjxjBns2Sm6yW5L7ZIU3aF0ij440fUlXKahLJ8FBWXpDiMKrIdd3a8OFoQNGThjaq2oVvpeAaidv6WyIRONN6e5jQSuttKYSZL+bf1P7QjRSkAtYIaR7l8+is6D3MdMFS2CMuW/gw4btrAAAA"
+  },
+  "officeLounge": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Colleagues collaborating in a bright modern office lounge",
+    "credit": "Thirdman, Pexels 7652246",
+    "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgC7AYy80QYumC1RJdLCCMkIOAD+te8am92whBiaxAexA8jMf0BjcvEYvvSZp3V3jyr3vtU/74GlT8+/WoKPtOmjGovxXWQHkWHEXntbEgxbG47IulGFaDOpU5svdlDxxJ7HxZehU0oE91DPiPRRicZ6s7OH0aQqaS9oU8MSGOO764X9ksw2tjLO13bkee0HGXt3cO3VeUhl7ewpfoONwAA="
+  },
+  "boardTeam": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Executive team seated around a bright modern boardroom table",
+    "credit": "Pexels 1367274",
+    "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQDKAYwm31eGjdSdP+8U120GxeAA/usuQjP1VyM0gYebu/QPGx5/I+IubFjWIELRpJQ/mxB3NgC33XX5B1iqOSED6+HvlGVB2cK2okS/8W4VsExfD2K0JhccODa4UfijZbvCEdDt7l2ylH/SCzzXkYyqo/13kB4BOtMuD5T6BHeAvpFmDG3rCaLGNFpbR+uYOAAA"
+  },
+  "partnerHandshake": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Business partners shaking hands across a desk with strategy documents",
+    "credit": "ANTONI SHKRABA, Pexels 8837510",
+    "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZgCdL1GUBi/4tl5n6j//swvaa6xEcAAA/ufroM54Ksxg+rvvs8WHJZpCA9EsTqm13nPZCv+mgH3X3LdWtiUA6PLfKlq52jfnt+X9NShN0xVN/yFKa0FzMC5mu57f6HyS4SexvGVMCOHuxxQA5BmDLVb917cI1pGjThnuH0TE7aM0VPEAtTzb+ghqBwMkBugVTjbKCOIrUv9+HBpkBaxEAAA="
+  },
+  "supplyContract": {
+    "width": 3840,
+    "height": 2564,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Formal handshake over a signed agreement and laptop in an office",
+    "credit": "Pavel Danilyuk, Pexels 8112180",
+    "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAADQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JYwCdACCrU2CXCfp9vkAA/VBUzoUxPHhP3S3FCyTBGXEbdvh8P0/sYIuUkDdeQTRRwGssjivNeaaie0KnppvOm6zS8sYAngfA8owqAYSRodpd/a2hYj2BiOb2kxcCPu9lhL7xx2TMBFshUVIOE8A5svGSeAa8vf1hPApCM2nRgusvK7V80Gt3gKis2AAA"
+  },
+  "dealMeeting": {
+    "width": 3840,
+    "height": 2548,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Business leaders shaking hands across a meeting room table",
+    "credit": "Sora Shimazaki, Pexels 5668510",
+    "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBb3O4FwMMYZbPNO4IwuVjHksk2AAP6vnuVq5oKPlGp3EoR+CXo3j9QlyAUDpXNQ4PqPygt1Xn8RDETgAlDQzPDSLossBNDya9Fq+lkRMK2xOq/i3DSEwYacSgDXvbkc3+1rQnI3UO+z/J9bT+UeYitBi9Utan1eDZtNZHakEh59Zw/dQSgNq7yyqeDeRGlrPmjcwAA="
+  },
+  "frankfurtHub": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Modern glass office towers in Frankfurt business district",
+    "credit": "Tanita Lupa, Pexels 39802715",
+    "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAADQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdL112AAFnPoQaFuqbMDnGcDlTAAD+bRFrPsKT+OcL/B0HFISa8TnH+gix+esc5ZjiWFvLSpWID36iU5tJ5rd6ojFwG9gVIOarYOHTM0VwdopiuOp2sUjK4JSYaNf2tPz+OxBkb38rdsQxzJOwmsrBhiH1Is348ge6U4z2eJcln0eX777wotvYVJQkF48LPveDh0T49/bDs8/0WqTNOskyfgAA"
+  },
+  "dubaiSkyline": {
+    "width": 3840,
+    "height": 2555,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Modern commercial skyline in Dubai",
+    "credit": "San Photography, Pexels 35791369",
+    "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JaACdBagBIt2WL5YSigAA/ZWeDmHABi/9nGN71bd3yUs1X3zPiyHzHue9qjEqWrTkFmV/B24axvTtqnxEhTLdFfepKZOVh2Dq3aAjEkmnU1QqKNkQwXu17JkrvJloXQPJr12buY82nOeuLrwSWKsMAAA="
+  },
+  "amberFacade": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Warm bronze perforated architectural facade panels",
+    "credit": "Tom Fisk, Pexels 34418166",
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoYABAAPu1qrU8ppiQiMAgBMB2JZACdMoGvwAOCk+I4xJ9UgADNVZu1ubc6EbnxXFp25Np90r/vd06ntQRUOExfV/7JXG3VhE4K16gBBDFiM7xa23XZcZp32SkxkBcZrhtSe66MpqTEcLKH5kx53l9iFRIDyl3qgcgxE6I54GwZxj2cYav5CgAA"
+  },
+  "archGeometry": {
+    "width": 3840,
+    "height": 2880,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Monochrome geometric planes of contemporary architecture",
+    "credit": "Pexels 27077493",
+    "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoYABIAPu1sqlEppaOiqAqpMB2JaQAAKvs1wV8k8Rst6CvkJ8XrgAD+HklGbIGARpqiYsOWbr92OPzApKNWI6IgoJwjnzu770hQRyCHe0DM3egxGEY3ysuWqE1ab/bvBjdTmpesUjEMOrbsJzY/1Jj7t4opZ6kqdPjn1Awl+ngnEx+S6hrnegAAAAA="
+  },
+  "atriumLobby": {
+    "width": 3840,
+    "height": 2553,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Sunlit glass corporate atrium lobby with colleagues walking",
+    "credit": "Chermiti Mohamed, Pexels 37515158",
+    "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQCdBAgBSXrsqmcx+yzkQ2HAAP7p+3MCAjPS2yX8/D7L0C+5Zm3uIQcXOHmsvUCktwMAvpYaaoNAiUj1sHhry/HBJNIKTCBrxBgJScHEWFS6jpzNOAidsQQQby7Xs1weTPmYyZBXy9UwqnQ+KxgxG+7UTdv+SZgAAA=="
+  },
+  "ecoCampus": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Sustainable green glass building with climbing foliage and solar canopy",
+    "credit": "Krystian B, Pexels 37731380",
+    "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQAqkcQOQ15XZA350NtG0wAD+6uyjiDFyel7TYibIbfPeUblmEfl/6Vm30BNzesFjpyJduP0DyCvYv4OY2OrcH9/w/tiXOVbEafx13/8l6+mv8TZLGr+vMQq4JT3wJ7TxO3ilM2F3pw+CtP7IMnEEKeW0kIyOmiAAAA=="
+  },
+  "solarFacility": {
+    "width": 3840,
+    "height": 2561,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Clean modern facility roof lined with solar panels behind green trees",
+    "credit": "Vladimir Srajber, Pexels 22032343",
+    "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdAB3td6blTsB5SSWYAP4WFVYwQ1z0xPtvDJQh/d9W6LlEzKbFWYimxQ/NO1Hx/WeQAzf5XaTBTPbBODhJWV3ZGwfrT8n3oc2WJfsMDLLC+dIPWaEYyFluahaEVcF3d0yl81DAjyko3qv7n+TDZVVrmhPkhLsl/xjwXiqBMebRY/4DoxrmsoAAAA=="
+  },
+  "animalClinic": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Veterinarian examining a German Shepherd in a sterile clinic",
+    "credit": "Tima Miroshnichenko, Pexels 6235114",
+    "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADwAwCdASoYABAAPu1kqU2ppaOiMAgBMB2JQBYdg8oO1OYXHtcrIxAAAPxaks7G6yBjD9Zan2lHaVqV/nMXVeYmgxfgqzigsNCif7+ILwnNwIpbfq7jvtbxgjqoPBtny3MgmQiz3wE3ln9jBXWr4SKHi1myJ0cXuDy+aaEU65XbhmOxBVQf1G3KQVBgTpcAAAA="
+  },
+  "apiSynthesis": {
+    "width": 3840,
+    "height": 2560,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Crystalline white active pharmaceutical powder and volumetric flasks on a lab bench",
+    "credit": "MART PRODUCTION, Pexels 7230331",
+    "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZAC7BagSBAdHDcc2gWql8/2HGUAA/tk+QyuinY4d0OBPS659b15UPUtqNVRuKVdQCSuwpCN3ETrD+QUPFGf6gsHUT+Gsv6zoSccAOVAGOmk2gCzstXQTqvd9qzNZu6tPX3aMuMfkpxzU0Y4y5u0SlMDlGPcmBWH3l7KTE9VvxRsn4sZZmdWH0pmzN0AA"
+  },
+  "scienceTeam": {
+    "width": 3840,
+    "height": 2561,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Pharmaceutical scientists in lab coats reviewing technical documentation together",
+    "credit": "Mikhail Nilov, Pexels 8851722",
+    "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABwBACdASoYABAAPu1iqU2ppaQiMAgBMB2JZwBUftwJspnd/+6K4wLx6vQPCADbjHizaEFMc8UErKtU4qy42zXbRcUvOKqX/hKVHp2KY4ly0mrqVEM2x+wCTdSepW7T2QgQemSB0idP81AWjL5ySPMJfNDjfPaXt6SsZVZkzfI77Uej2WD0bH+XInJLyBgA"
+  },
+  "airFreight": {
+    "width": 3840,
+    "height": 2880,
+    "widths": [
+      640,
+      1080,
+      1920,
+      2560,
+      3840
+    ],
+    "alt": "Export cargo pallets being loaded into a wide-body aircraft hold",
+    "credit": "Ethan Nguyen, Pexels 9749472",
+    "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACwBACdASoYABIAPu1qrVCppaQiqAqpMB2JYwCo9BDPao1m325j77f1pjCfcPkQAP5ZU1iCLe70a/3+KGJsB5L8zDkInouLH1mXMRNLKA0qDqFfutbKohPS5Y+p1AkV0o3IORVGrzQTDS+guFapSJCv8DOgauyVgHAOllUsOxsI+W1tGn8d7JuIDYGH5vkwdb74loq0KHWsnHkM0KLV65ZaYAA="
+  },
   "team": {
     "width": 1216,
     "height": 973,
@@ -187,19 +957,6 @@
     "alt": "HRV Pharma office reception in Hyderabad",
     "credit": "HRV Pharma",
     "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBQCdASoYABoAPu1urlIppiQiqAgBMB2JYgDA3BEDahJ+bnb0Z5Z1aD7iP/3Wa9/8ECNXAAD7pUahbjJwxLgFxuTP3RQR8XDYnZSrfq2Rva6hJQc8AsfDjtTAhLrGBHXiifuGGyT6W+UNRYM2Ki/DIWtIwzN8PqQDzs0cBTGVNiCqFRjcb26hGkytPRuEGB+nhtRbs78/L7PLo3XwexYMy92ecwADOyGDrUirIFWrAAAA"
-  },
-  "precision": {
-    "width": 2100,
-    "height": 1317,
-    "widths": [
-      640,
-      1080,
-      1920,
-      2100
-    ],
-    "alt": "Scientist pipetting samples into a rack of tubes",
-    "credit": "HRV Pharma",
-    "blur": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABQBACdASoYAA8APu1iqU2ppaOiMAgBMB2JYgCdAB9x/rNEg58m3JqHF32gAP7BtmeKRoJd7zAUwD72gWsxoP1uBx6LeR4ud0sPo3ogude+doEl73vIoY+HPTa/VG9r0lOJf/+Zcs3mCb6dO/pg/5FnK8r1fK/ceMdN0BRX64br3qPqFNXZ282Z7WmRBtx2JkqI1fhzU9ShHjnS3x2ErFWpWsfXmk93mwwxNRw7SyD0AA=="
   },
   "microscope": {
     "width": 1250,

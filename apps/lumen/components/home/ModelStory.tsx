@@ -2,7 +2,8 @@
 
 import { useRef } from 'react'
 import { home } from '@hrv/core/content'
-import { gsap, useGSAP, Lottie, type LottieName } from '@hrv/core/motion'
+import { gsap, useGSAP, type LottieName } from '@hrv/core/motion'
+import { BrandLottie } from '@/components/theme'
 import { Picture } from '@hrv/core/ui'
 
 const icons: LottieName[] = ['twinSites', 'network', 'batchCheck', 'answer']
@@ -42,18 +43,18 @@ export function ModelStory() {
         {home.model.steps.map((s, i) => {
           const icon = icons[i]
           return (
-            <li key={s.title} className="model-card">
+            <li key={s.title} className="model-card" data-tilt="5">
               <div>
                 <span className="step num">Step {i + 1} of 4</span>
                 <h3 className="h3">{s.title}</h3>
               </div>
-              <Lottie name={icon} className="lottie" label={`${s.title} animation`} accent="#F26A21" ink="#101214" />
+              <BrandLottie name={icon} className="lottie" label={`${s.title} animation`} />
               <p className="body">{s.text}</p>
             </li>
           )
         })}
         <li className="model-card is-media" aria-hidden="true">
-          <Picture name="precision" sizes="(min-width: 900px) 720px, 88vw" />
+          <Picture name="batchReview" sizes="(min-width: 900px) 720px, 88vw" />
         </li>
       </ol>
     </section>

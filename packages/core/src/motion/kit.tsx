@@ -255,7 +255,11 @@ const buildPath = (h: number) => {
 }
 
 /** A capsule travels down a drawn path and each step lights up as it is reached. Stays a plain ordered list for assistive tech. */
-export function DosageTimeline({ steps, className, track = 'rgba(0,0,0,0.12)', line = '#F26A21', capsule = ['#F26A21', '#FFFFFF'] }: { steps: Step[]; className?: string; track?: string; line?: string; capsule?: [string, string] }) {
+export function DosageTimeline({ steps, className, track = 'rgba(0,0,0,0.12)', line = '#F26A21', capsule = ['#F26A21', '#FFFFFF'], onStep }: { steps: Step[]; className?: string; track?: string; line?: string; capsule?: [string, string]; onStep?: (index: number) => void }) {
+  const report = useRef(onStep)
+  useEffect(() => {
+    report.current = onStep
+  }, [onStep])
   const root = useRef<HTMLDivElement>(null)
   const [h, setH] = useState(0)
 
@@ -280,8 +284,19 @@ export function DosageTimeline({ steps, className, track = 'rgba(0,0,0,0.12)', l
         .timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: el, start: 'top 70%', end: 'bottom 60%', scrub: 0.8 } })
         .fromTo('[data-draw]', { drawSVG: '0%' }, { drawSVG: '100%' }, 0)
         .to('[data-capsule]', { motionPath: { path: '[data-route]', align: '[data-route]', alignOrigin: [0.5, 0.5], autoRotate: 90 } }, 0)
-      items.forEach((item) =>
-        ScrollTrigger.create({ trigger: item, start: 'top 62%', onEnter: () => (item.dataset.on = 'true'), onLeaveBack: () => (item.dataset.on = 'false') }),
+      items.forEach((item, i) =>
+        ScrollTrigger.create({
+          trigger: item,
+          start: 'top 62%',
+          onEnter: () => {
+            item.dataset.on = 'true'
+            report.current?.(i)
+          },
+          onLeaveBack: () => {
+            item.dataset.on = 'false'
+            report.current?.(Math.max(0, i - 1))
+          },
+        }),
       )
     },
     { scope: root, dependencies: [h], revertOnUpdate: true },
@@ -330,9 +345,10 @@ export function StackCards({ as = 'div', children, className, depth = 0.05 }: { 
       cards.forEach((card, i) => {
         const next = cards[i + 1]
         if (!next) return
-        gsap.to(card, {
+        if (getComputedStyle(card).position !== 'sticky') return
+        gsap.fromTo(card, { scale: 1, filter: 'brightness(1)' }, {
           scale: 1 - depth * Math.min(cards.length - 1 - i, 3),
-          filter: 'brightness(0.82)',
+          filter: 'brightness(0.9)',
           ease: 'none',
           scrollTrigger: { trigger: next, start: 'top bottom', end: () => `top ${parseFloat(getComputedStyle(next).top) || 0}px`, scrub: true, invalidateOnRefresh: true },
         })
